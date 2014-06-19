@@ -1,4 +1,4 @@
-# Follow the following steps to setup the server:
+## Follow the following steps to setup the server:
 1 Open Package Manager Console: **Tools -> NuGet Package Manager -> Package Manager Console**
 
 2	At the command line PM> type:  **Install-Package WebApiProxyServer**
