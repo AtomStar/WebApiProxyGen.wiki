@@ -3,7 +3,7 @@
 
 2	At the command line PM> type:  **Install-Package WebApiProxyServer**
 
-	This adds a reference to **WebApiProxyGen** and **WebApi2**
+This adds a reference to **WebApiProxyGen** and **WebApi2**
 
 3 Register a route for the **MetadataHandler**  in **App_Start -> WebApiConfig.cs**:
 
