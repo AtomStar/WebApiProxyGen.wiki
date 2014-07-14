@@ -9,9 +9,9 @@
 ![](https://googledrive.com/host/0BwwmUpymTB5WeWhkbU1iYkg3ZGs/Client2.JPG)
 
 
-4 	Set proxy details in **WebApiProxy.config**. Usually you only need to specify the **endpoint address**, but if you have more than one api you create a duplicate of the **<proxy>** node:
+4 	Set proxy details in **WebApiProxy.config**. Usually you only need to specify the **endpoint address** for the meta data and the **baseaddress** of your web api, but if you have more than one api you create a duplicate of the **<proxy>** node:
 
-![](https://googledrive.com/host/0BwwmUpymTB5WeWhkbU1iYkg3ZGs/ClientConfig.JPG)
+![](https://googledrive.com/host/0BwwmUpymTB5WeWhkbU1iYkg3ZGs/WebApiProxyConfig.JPG)
 
 5 	Save all changes. Then right click the **WebProxy.tt** file and build the proxy classes with _“Run custom tool”_
 
