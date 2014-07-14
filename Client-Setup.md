@@ -13,7 +13,7 @@
 
 ![](https://googledrive.com/host/0BwwmUpymTB5WeWhkbU1iYkg3ZGs/WebApiProxyConfig.JPG)
 
-5 	Save all changes. Then right click the **WebProxy.tt** file and build the proxy classes with _“Run custom tool”_
+5 	**Save** all changes and **rebuild** the project. Then right click the **WebProxy.tt** file and build the proxy classes with _“Run custom tool”_
 
 6 	Proxy classes are generated in **WebProxy.cs** under the **WebProxy.tt** file
 
