@@ -9,7 +9,7 @@
 ![](https://googledrive.com/host/0BwwmUpymTB5WeWhkbU1iYkg3ZGs/Client2.JPG)
 
 
-4 	Set proxy details in **WebApiProxy.config**. Usually you only need to specify the **endpoint address** for the meta data and the **baseaddress** of your web api, but if you have more than one api you create a duplicate of the **<proxy>** node:
+4 	Set proxy details in **WebApiProxy.config**. Usually you only need to specify the **endpoint address** for the meta data and the **base address** of your web api, but if you have more than one api you create a duplicate of the **<proxy>** node:
 
 ![](https://googledrive.com/host/0BwwmUpymTB5WeWhkbU1iYkg3ZGs/WebApiProxyConfig.JPG)
 
