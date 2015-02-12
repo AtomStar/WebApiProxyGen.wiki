@@ -7,7 +7,7 @@ This adds a reference to **WebApiProxyGen** and **WebApi2**
 
 3 Register a route for the **MetadataHandler**  in **App_Start -> WebApiConfig.cs**:
 
-![](http://googledrive.com/host/0BwwmUpymTB5WeWhkbU1iYkg3ZGs/serveraddhandler.jpg)
+<a href="http://googledrive.com/host/0BwwmUpymTB5WeWhkbU1iYkg3ZGs/serveraddhandler.jpg">![](http://googledrive.com/host/0BwwmUpymTB5WeWhkbU1iYkg3ZGs/serveraddhandler.jpg)</a>
 
 4 Add a **controller** to the Controllers folder similar to the below:
 
