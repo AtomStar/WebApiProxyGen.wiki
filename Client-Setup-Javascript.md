@@ -17,7 +17,7 @@
 
 6 	Javascript proxy data classes are generated in **WebProxy.js** under the **WebProxy.tt** file
 
-7       Reference your **WebProxy.js** file in your page javascript file to enable **intellisense**:
+7       Reference your **WebProxy.js** file in your page javascript file to enable **intellisense** and press **Ctrl+Shift+J** to refresh intellisense:
 
 ![](https://googledrive.com/host/0BwwmUpymTB5WeWhkbU1iYkg3ZGs/JSClientIntellisense.JPG)
 
