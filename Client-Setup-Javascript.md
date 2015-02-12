@@ -25,7 +25,7 @@
 
 ![](https://googledrive.com/host/0BwwmUpymTB5WeWhkbU1iYkg3ZGs/JSClientIndex.JPG)
 
-9       A **3-tier design** design is followed on the client. The following gives an overview:
+9       A **<a href="https://googledrive.com/host/0BwwmUpymTB5WeWhkbU1iYkg3ZGs/Jquery%203%20tier%20overview.png">3-tier design</a>** design is followed on the client. The following gives an overview:
 
 <a href="https://googledrive.com/host/0BwwmUpymTB5WeWhkbU1iYkg3ZGs/Jquery%203%20tier%20overview.png"><img src="https://googledrive.com/host/0BwwmUpymTB5WeWhkbU1iYkg3ZGs/Jquery%203%20tier%20overview.png" align="left" height="100%" width="100%" ></a>
 
