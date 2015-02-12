@@ -27,5 +27,5 @@
 
 9       A **3-tier design** design is followed on the client. The following gives an overview:
 
-![](https://googledrive.com/host/0BwwmUpymTB5WeWhkbU1iYkg3ZGs/Jquery%203%20tier%20overview.png
+![](https://googledrive.com/host/0BwwmUpymTB5WeWhkbU1iYkg3ZGs/Jquery%203%20tier%20overview.png)
 
