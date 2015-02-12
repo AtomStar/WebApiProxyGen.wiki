@@ -1,0 +1,1 @@
+Open package manager console and type: install-package WebApiProxyClientJS
